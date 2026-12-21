@@ -1,0 +1,15 @@
+services:
+  api:
+    build:
+      context: ../../backend
+      dockerfile: ../deploy/docker/api.Dockerfile
+    container_name: blob-api
+    ports:
+      - "8080:8080"
+
+  postgres:
+
+  migrate:
+
+  client:
+    
